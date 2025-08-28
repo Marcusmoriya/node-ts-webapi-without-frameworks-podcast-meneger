@@ -1,0 +1,26 @@
+[
+{
+    "podcastName":"flow",
+    "episode":"CBUM - Flow 319",
+    "videoId":"pQSuQmUfS30",
+    "category": ["Saúde", "bodybuilder"]
+ },
+ {
+     "podcastName":"exp",
+     "episode":"Experience Podcast 30",
+     "videoId":"g-BjJmbvQZ0",
+     "category":["Tecnologia", "Carreira"]
+ },
+ {
+    "podcastName":"flow",
+    "episode":"CLÓVIS DE BARROS - Flow #477",
+    "videoId":"sVfBJY-YWAM/hq720",
+    "category":["filosofia","pensamento critico"]
+ },
+ {
+    "podcastName":"Ltda",
+    "episode":" AKITA, ROBERTA E CAVALLINI Inteligência Ltda.Podcast #1583",
+    "videoId":"_Hl9wiLkns4",
+    "category":["IA","Inovação"]
+ }
+]

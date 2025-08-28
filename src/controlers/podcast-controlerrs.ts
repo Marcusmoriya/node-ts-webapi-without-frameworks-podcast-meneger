@@ -1,0 +1,31 @@
+import {IncomingMessage, ServerResponse} from "http"
+
+import {serviceListEpisodes} from '../services/listepisodes-service'
+import { serviceFilterEpisodes } from "../services/filter-episodes"
+import { ContentType } from "../utils/content/type"
+import { PodcastTransferModel } from "../models/Podcast-Transfer-Model"
+
+
+export const getListEpisodes = async(
+    request : IncomingMessage,
+    response:ServerResponse)=>{
+
+    const content:PodcastTransferModel = await serviceListEpisodes()
+
+    response.writeHead(content.statusCode,{'content-type':ContentType.JSON})
+    response.write(JSON.stringify(content.body))
+
+    response.end()
+}
+
+
+export const getFilterEpisodes = async(request :IncomingMessage,
+    response:ServerResponse)=>{
+
+    const content:PodcastTransferModel= await serviceFilterEpisodes(request.url)
+
+     response.writeHead(content.statusCode,{'content-type':ContentType.JSON})
+     response.write(JSON.stringify(content.body))
+     
+     response.end()
+}
